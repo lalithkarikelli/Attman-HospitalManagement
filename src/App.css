@@ -1,0 +1,6 @@
+/* App-level styles intentionally minimal.
+   Admin UI styles live in src/pages/pages.css and src/components/layout.css. */
+
+#root {
+  min-height: 100vh;
+}
